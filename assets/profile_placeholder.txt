@@ -1,0 +1,15 @@
+# Profile Image Placeholder
+
+This is a placeholder for your profile image.
+
+To add your profile picture:
+1. Save your photo as "profile.jpg" (or profile.png)
+2. Replace this file in the assets/ folder
+3. Recommended size: 500x500 pixels or larger (square format)
+4. Update the file references in the code if needed
+
+For best results, use:
+- High quality image
+- Professional photo
+- Square aspect ratio
+- Good lighting
