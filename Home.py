@@ -29,7 +29,7 @@ with col_main:
             <h1 class="hero-title">Dipesh Bhosale</h1>
             <h2 class="hero-subtitle">DevOps Site Reliability Engineer</h2>
             <div class="hero-description">
-                Experienced DevOps SRE with 2.5+ years at Wipro Limited, specializing in Microsoft Azure DevOps.
+                Experienced DevOps SRE with 2.7+ years at Wipro Limited, specializing in Microsoft Azure DevOps.
                 Expert in cloud infrastructure, incident management, and reliability engineering.
             </div>
             <div style="margin-top: 35px; padding: 16px 24px; background: rgba(255,255,255,0.95); border-radius: 12px; border: 2px solid rgba(255,255,255,0.3); backdrop-filter: blur(10px); position: relative; z-index: 1;">
